@@ -30,42 +30,6 @@ with the existing ngenuity-linux-cli USB/HID backend.
 > This is an independent interoperability project. It is not
 > affiliated with, sponsored by or endorsed by HyperX or HP.
 
-## Screenshots
-
-The original HyperX NGENUITY interface running on Linux
-(Kubuntu / KDE Plasma), connected to a physical
-Pulsefire Haste 2 Pro wireless mouse.
-
-### Device overview
-
-![HyperX NGENUITY running on Linux](docs/screenshots/home.png)
-
-### DPI and sensor configuration
-
-![HyperX Pulsefire Haste 2 Pro sensor settings on Linux](docs/screenshots/sensor-dpi.png)
-
-### Button remapping
-
-![HyperX mouse button remapping on Linux](docs/screenshots/button-remapping.png)
-
-### Linux mouse settings
-
-![NGENUITY integrated with KDE mouse settings](docs/screenshots/linux-mouse-settings.png)
-
-### Device manager
-
-![HyperX mouse and receiver firmware information on Linux](docs/screenshots/device-manager.png)
-
-### Profile management interface
-
-![Original NGENUITY profile interface on Linux](docs/screenshots/profiles.png)
-
-Automatic game linking has not yet been fully validated.
-
-*Actual screenshots of the compatibility port running on Linux.
-The original graphical resources are imported locally from
-user-provided NGENUITY files. All third-party rights are retained.*
-
 ## Development status
 
 Early alpha. Hardware-tested on a HyperX Pulsefire Haste 2 Pro
@@ -104,6 +68,63 @@ Tested USB identifiers:
 Tested on Kubuntu with KDE Plasma.
 
 Other HyperX devices and distributions have not yet been validated.
+
+## Screenshots
+
+Original HyperX NGENUITY running on Kubuntu / KDE Plasma.
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <b>Device overview</b><br>
+      <a href="docs/screenshots/home.png">
+        <img src="docs/screenshots/home.png" width="100%" alt="HyperX NGENUITY on Linux">
+      </a>
+    </td>
+    <td align="center" width="50%">
+      <b>Sensor &amp; DPI</b><br>
+      <a href="docs/screenshots/sensor-dpi.png">
+        <img src="docs/screenshots/sensor-dpi.png" width="100%" alt="Pulsefire Haste 2 Pro DPI settings">
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <b>Button remapping</b><br>
+      <a href="docs/screenshots/button-remapping.png">
+        <img src="docs/screenshots/button-remapping.png" width="100%" alt="HyperX button remapping on Linux">
+      </a>
+    </td>
+    <td align="center">
+      <b>Linux mouse settings</b><br>
+      <a href="docs/screenshots/linux-mouse-settings.png">
+        <img src="docs/screenshots/linux-mouse-settings.png" width="100%" alt="KDE mouse integration">
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <b>Device manager</b><br>
+      <a href="docs/screenshots/device-manager.png">
+        <img src="docs/screenshots/device-manager.png" width="100%" alt="Mouse and receiver firmware information">
+      </a>
+    </td>
+    <td align="center">
+      <b>Profile management interface</b><br>
+      <a href="docs/screenshots/profiles.png">
+        <img src="docs/screenshots/profiles.png" width="100%" alt="Original NGENUITY profiles on Linux">
+      </a>
+    </td>
+  </tr>
+</table>
+
+*Click any screenshot to view it at full resolution.*
+
+Automatic game linking has not yet been fully validated.
+
+*Actual screenshots of the compatibility port. Original graphical
+resources are imported locally from user-provided NGENUITY files.
+All third-party rights are retained.*
 
 ## Architecture
 
