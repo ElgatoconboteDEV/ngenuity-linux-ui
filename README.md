@@ -69,6 +69,17 @@ Tested on Kubuntu with KDE Plasma.
 
 Other HyperX devices and distributions have not yet been validated.
 
+> [!TIP]
+> **Help expand HyperX hardware support on Linux!**
+>
+> If you own other HyperX peripherals and are interested in helping expand hardware compatibility, contributions are welcome!
+>
+> You can [open a GitHub issue](https://github.com/ElgatoconboteDEV/ngenuity-linux-ui/issues/new?template=hardware-compatibility.md) with your device model and testing results, or [submit a pull request](https://github.com/ElgatoconboteDEV/ngenuity-linux-ui/pulls) with compatibility improvements, bug fixes or verified hardware support.
+>
+> Community testing will be essential to expanding support beyond the Pulsefire Haste 2 Pro.
+>
+> See the [contribution guidelines](CONTRIBUTING.md).
+
 ## Screenshots
 
 Original HyperX NGENUITY running on Kubuntu / KDE Plasma.
