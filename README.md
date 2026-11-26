@@ -1,12 +1,20 @@
-# NGENUITY Linux UI
+# HyperX NGENUITY for Linux
 
-An unofficial Linux compatibility port of the original HyperX NGENUITY
-desktop interface, powered by the existing ngenuity-linux-cli backend.
+NGENUITY Linux UI is an open-source compatibility layer that runs
+the original HyperX NGENUITY graphical interface on Linux without
+Wine or a Windows virtual machine.
 
-The project runs the original Avalonia interface and replaces
-platform-specific services with Linux adapters.
+Configure your HyperX Pulsefire Haste 2 Pro mouse on Linux:
+RGB lighting, DPI stages, 4000 Hz polling rate, button remapping,
+macros, battery monitoring and mouse settings.
 
-No Wine or Windows virtual machine is required.
+The project uses Avalonia, .NET, Harmony and Linux platform adapters
+with the existing ngenuity-linux-cli USB/HID backend.
+
+[![Release](https://img.shields.io/github/v/release/ElgatoconboteDEV/ngenuity-linux-ui?include_prereleases)](https://github.com/ElgatoconboteDEV/ngenuity-linux-ui/releases)
+[![License](https://img.shields.io/github/license/ElgatoconboteDEV/ngenuity-linux-ui)](LICENSE)
+![Platform](https://img.shields.io/badge/platform-Linux-blue)
+![Status](https://img.shields.io/badge/status-alpha-orange)
 
 > [!IMPORTANT]
 > **Original HyperX NGENUITY software required.**
@@ -45,6 +53,22 @@ connected through its wireless receiver, using KDE Plasma.
 | XDG automatic startup | Implemented |
 | Firmware updates | Disabled |
 
+## Hardware compatibility
+
+| Device | Connection | RGB | DPI | Polling | Buttons | Macros | Battery |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| HyperX Pulsefire Haste 2 Pro | Wireless 2.4 GHz | Yes | Yes | 4000 Hz | Yes | Yes | Yes |
+
+Tested USB identifiers:
+
+- Vendor ID: 03f0
+- Wireless receiver: 0cbd
+- Wired device: 0abd (full GUI support pending)
+
+Tested on Kubuntu with KDE Plasma.
+
+Other HyperX devices and distributions have not yet been validated.
+
 ## Architecture
 
     Original NGENUITY / Avalonia interface
@@ -58,6 +82,19 @@ connected through its wireless receiver, using KDE Plasma.
                USB / HID
 
 The upstream backend is used without modifications.
+
+## Quick start
+
+Clone the repository:
+
+    git clone https://github.com/ElgatoconboteDEV/ngenuity-linux-ui.git
+    cd ngenuity-linux-ui
+
+Install the .NET 10 SDK and the upstream ngenuity-linux-cli backend.
+
+Obtain the compatible original NGENUITY installer from HyperX.
+
+Follow the installation and device-permission instructions below.
 
 ## Requirements
 
@@ -120,6 +157,40 @@ Reconnect the receiver after installing the rule.
 - Firmware updates and original software updates are disabled.
 - Sleep, reconnection and multi-device support require further work.
 - A clean installation on a second computer has not yet been validated.
+
+## Frequently asked questions
+
+### Does HyperX NGENUITY work on Linux?
+
+This unofficial project runs the original NGENUITY interface
+through the Linux .NET runtime and Linux hardware adapters.
+
+### Can I configure the HyperX Pulsefire Haste 2 Pro on Linux?
+
+Yes. Wireless RGB effects, DPI, 4000 Hz polling rate, button
+assignments, macros and battery monitoring have been tested
+on physical hardware.
+
+### Does it require Wine?
+
+No. It runs using .NET and Avalonia on Linux.
+
+### Are the original HyperX files included?
+
+No. Users must obtain the original NGENUITY software separately.
+Required proprietary files are extracted locally.
+
+### Are firmware updates supported?
+
+No. Firmware updates are deliberately disabled.
+
+### Does it support Steam Deck, Arch Linux or Fedora?
+
+These environments have not yet been validated.
+
+### Is this an official HyperX product?
+
+No. This is an independent interoperability project.
 
 ## Credits
 
