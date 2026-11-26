@@ -265,6 +265,22 @@ These environments have not yet been validated.
 
 No. This is an independent interoperability project.
 
+## Community contributions
+
+Contributions are welcome from both users and developers.
+
+If you own a HyperX peripheral, you can help expand Linux
+compatibility by sharing hardware testing results.
+
+- [Report hardware compatibility](https://github.com/ElgatoconboteDEV/ngenuity-linux-ui/issues/new?template=hardware-compatibility.md)
+- [Report a bug](https://github.com/ElgatoconboteDEV/ngenuity-linux-ui/issues/new?template=bug-report.md)
+- [Submit a pull request](https://github.com/ElgatoconboteDEV/ngenuity-linux-ui/pulls)
+- [Hardware compatibility database](HARDWARE_COMPATIBILITY.md)
+- [Contribution guidelines](CONTRIBUTING.md)
+
+Anyone can fork the repository and propose improvements.
+All contributions are reviewed by the maintainers before merging.
+
 ## Credits
 
 - PMarinov1994: ngenuity-linux-cli and its hardware protocol backend.
