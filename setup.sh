@@ -129,5 +129,8 @@ export NG_EXPECTED_DEVICE_ID="$IDENTITY"
 
 "$BACKEND/.venv/bin/python" -m py_compile port-original/*.py
 
+bash "$ROOT/install-desktop.sh"
+
 echo "[OK] Local installation complete"
-echo "Run: bash iniciar-original.sh"
+echo "Launch HyperX NGENUITY from your application menu"
+echo "Or run: bash iniciar-original.sh"

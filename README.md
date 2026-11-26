@@ -188,6 +188,22 @@ Start the application:
 
     bash iniciar-original.sh
 
+### Application menu integration
+
+The installer automatically creates a desktop launcher and
+an application icon using the Linux XDG desktop standard.
+
+After installation, search for **HyperX NGENUITY** in your
+desktop environment's application menu.
+
+To reinstall the launcher without rebuilding the application:
+
+    bash install-desktop.sh
+
+No administrator privileges are required.
+
+
+
 The installer does not distribute the proprietary original binaries.
 They are extracted locally from a user-provided installer.
 
