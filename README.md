@@ -30,6 +30,42 @@ with the existing ngenuity-linux-cli USB/HID backend.
 > This is an independent interoperability project. It is not
 > affiliated with, sponsored by or endorsed by HyperX or HP.
 
+## Screenshots
+
+The original HyperX NGENUITY interface running on Linux
+(Kubuntu / KDE Plasma), connected to a physical
+Pulsefire Haste 2 Pro wireless mouse.
+
+### Device overview
+
+![HyperX NGENUITY running on Linux](docs/screenshots/home.png)
+
+### DPI and sensor configuration
+
+![HyperX Pulsefire Haste 2 Pro sensor settings on Linux](docs/screenshots/sensor-dpi.png)
+
+### Button remapping
+
+![HyperX mouse button remapping on Linux](docs/screenshots/button-remapping.png)
+
+### Linux mouse settings
+
+![NGENUITY integrated with KDE mouse settings](docs/screenshots/linux-mouse-settings.png)
+
+### Device manager
+
+![HyperX mouse and receiver firmware information on Linux](docs/screenshots/device-manager.png)
+
+### Profile management interface
+
+![Original NGENUITY profile interface on Linux](docs/screenshots/profiles.png)
+
+Automatic game linking has not yet been fully validated.
+
+*Actual screenshots of the compatibility port running on Linux.
+The original graphical resources are imported locally from
+user-provided NGENUITY files. All third-party rights are retained.*
+
 ## Development status
 
 Early alpha. Hardware-tested on a HyperX Pulsefire Haste 2 Pro

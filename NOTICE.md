@@ -60,3 +60,14 @@ proprietary third-party components or overrides their license terms.
 
 This project is unofficial and is not affiliated with, sponsored
 by, authorized by or endorsed by HyperX or HP.
+
+## Documentation screenshots
+
+Screenshots illustrate interoperability with the original
+NGENUITY application on Linux.
+
+Third-party graphical content and trademarks visible in these
+screenshots retain their respective ownership and are excluded
+from this project's MIT License.
+
+Original application assets are not distributed separately.
