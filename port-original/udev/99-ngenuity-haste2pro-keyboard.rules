@@ -1,0 +1,3 @@
+SUBSYSTEM=="input", KERNEL=="input[0-9]*", ATTR{id/vendor}=="03f0", ATTR{id/product}=="0cbd", ATTR{name}=="HP, Inc HyperX Pulsefire Haste 2 Pro Keyboard", ENV{ID_INPUT_TABLET}:="", ENV{ID_INPUT_TABLET_PAD}:="", ENV{ID_INPUT}:="1", ENV{ID_INPUT_KEY}:="1", ENV{ID_INPUT_KEYBOARD}:="1"
+
+SUBSYSTEM=="input", KERNEL=="event*", ATTRS{id/vendor}=="03f0", ATTRS{id/product}=="0cbd", ATTRS{name}=="HP, Inc HyperX Pulsefire Haste 2 Pro Keyboard", ENV{ID_INPUT_TABLET}:="", ENV{ID_INPUT_TABLET_PAD}:="", ENV{ID_INPUT}:="1", ENV{ID_INPUT_KEY}:="1", ENV{ID_INPUT_KEYBOARD}:="1"

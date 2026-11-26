@@ -1,0 +1,34 @@
+# Proprietary upstream components
+/app/
+/original-installer/
+/ingenieria-inversa/
+/fuentes/
+/capturas/
+/licencias/
+
+# Local backend and configuration
+/backend/
+/.dotnet/
+/local.env
+
+# Build outputs
+**/build/
+**/bin/
+**/obj/
+**/__pycache__/
+**/backups/
+
+# Local files
+*.log
+*.bak
+*.backup
+*.dll
+*.exe
+*.so
+*.dylib
+*.zip
+*.nupkg
+*.pcapng
+*.tar
+*.gz
+*.pyc

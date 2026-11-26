@@ -1,0 +1,328 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <AssemblyName>LinuxOriginal</AssemblyName>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <DefaultItemExcludes>$(DefaultItemExcludes);build/**</DefaultItemExcludes>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Lib.Harmony" Version="2.4.3" />
+    <PackageReference Include="SkiaSharp.NativeAssets.Linux" Version="3.119.4" />
+    <PackageReference Include="HarfBuzzSharp.NativeAssets.Linux" Version="8.3.1.3" />
+    <Reference Include="Avalonia.Desktop">
+      <HintPath>../app/Avalonia.Desktop.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="Avalonia.Metal">
+      <HintPath>../app/Avalonia.Metal.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="Splat.DryIoc">
+      <HintPath>../app/Splat.DryIoc.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="CommunityToolkit.Mvvm">
+      <HintPath>../app/CommunityToolkit.Mvvm.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="System.ServiceModel.Primitives">
+      <HintPath>../app/System.ServiceModel.Primitives.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="Avalonia.Remote.Protocol">
+      <HintPath>../app/Avalonia.Remote.Protocol.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="System.ServiceModel.Duplex">
+      <HintPath>../app/System.ServiceModel.Duplex.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="Avalonia.Win32">
+      <HintPath>../app/Avalonia.Win32.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="Microsoft.Extensions.Configuration.Json">
+      <HintPath>../app/Microsoft.Extensions.Configuration.Json.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="HarfBuzzSharp">
+      <HintPath>../app/HarfBuzzSharp.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="Avalonia.OpenGL">
+      <HintPath>../app/Avalonia.OpenGL.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="NGENUITY.Assets">
+      <HintPath>../app/NGENUITY.Assets.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="Avalonia.FreeDesktop.AtSpi">
+      <HintPath>../app/Avalonia.FreeDesktop.AtSpi.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="Svg.Model">
+      <HintPath>../app/Svg.Model.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="System.Security.Cryptography.Xml">
+      <HintPath>../app/System.Security.Cryptography.Xml.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="Serilog.Sinks.File">
+      <HintPath>../app/Serilog.Sinks.File.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="NGENUITY.Controls">
+      <HintPath>../app/NGENUITY.Controls.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="Avalonia.Native">
+      <HintPath>../app/Avalonia.Native.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="MicroCom.Runtime">
+      <HintPath>../app/MicroCom.Runtime.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="ExCSS">
+      <HintPath>../app/ExCSS.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="Avalonia.MicroCom">
+      <HintPath>../app/Avalonia.MicroCom.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="Avalonia.X11">
+      <HintPath>../app/Avalonia.X11.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="Avalonia.Base">
+      <HintPath>../app/Avalonia.Base.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="Google.FlatBuffers">
+      <HintPath>../app/Google.FlatBuffers.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="NaCl">
+      <HintPath>../app/NaCl.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="AvaloniaUI.DiagnosticsSupport.Avalonia">
+      <HintPath>../app/AvaloniaUI.DiagnosticsSupport.Avalonia.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="Avalonia.Controls.ItemsRepeater">
+      <HintPath>../app/Avalonia.Controls.ItemsRepeater.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="System.Security.Cryptography.Pkcs">
+      <HintPath>../app/System.Security.Cryptography.Pkcs.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="Microsoft.Extensions.Primitives">
+      <HintPath>../app/Microsoft.Extensions.Primitives.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="NGENUITY.Platform.Common">
+      <HintPath>../app/NGENUITY.Platform.Common.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="NetMQ">
+      <HintPath>../app/NetMQ.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="Avalonia.Fonts.Inter">
+      <HintPath>../app/Avalonia.Fonts.Inter.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="System.ServiceModel.Security">
+      <HintPath>../app/System.ServiceModel.Security.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="DryIoc">
+      <HintPath>../app/DryIoc.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="Svg.SceneGraph">
+      <HintPath>../app/Svg.SceneGraph.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="AsyncIO">
+      <HintPath>../app/AsyncIO.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="Svg.Controls.Avalonia">
+      <HintPath>../app/Svg.Controls.Avalonia.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="Avalonia">
+      <HintPath>../app/Avalonia.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="Avalonia.Dialogs">
+      <HintPath>../app/Avalonia.Dialogs.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="Microsoft.Extensions.DependencyInjection.Abstractions">
+      <HintPath>../app/Microsoft.Extensions.DependencyInjection.Abstractions.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="Serilog">
+      <HintPath>../app/Serilog.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="Microsoft.Extensions.FileProviders.Abstractions">
+      <HintPath>../app/Microsoft.Extensions.FileProviders.Abstractions.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="Microsoft.Extensions.Logging.Abstractions">
+      <HintPath>../app/Microsoft.Extensions.Logging.Abstractions.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="Avalonia.Themes.Fluent">
+      <HintPath>../app/Avalonia.Themes.Fluent.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="Tmds.DBus.Protocol">
+      <HintPath>../app/Tmds.DBus.Protocol.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="Microsoft.Extensions.Configuration.Abstractions">
+      <HintPath>../app/Microsoft.Extensions.Configuration.Abstractions.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="NuGet.Versioning">
+      <HintPath>../app/NuGet.Versioning.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="NGENUITY.Platform.Windows">
+      <HintPath>../app/NGENUITY.Platform.Windows.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="Microsoft.Extensions.FileProviders.Physical">
+      <HintPath>../app/Microsoft.Extensions.FileProviders.Physical.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="NGENUITY.Common">
+      <HintPath>../app/NGENUITY.Common.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="Avalonia.Skia">
+      <HintPath>../app/Avalonia.Skia.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="Avalonia.FreeDesktop">
+      <HintPath>../app/Avalonia.FreeDesktop.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="Serilog.Sinks.Async">
+      <HintPath>../app/Serilog.Sinks.Async.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="Avalonia.Markup.Xaml">
+      <HintPath>../app/Avalonia.Markup.Xaml.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="Svg.Custom">
+      <HintPath>../app/Svg.Custom.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="Velopack">
+      <HintPath>../app/Velopack.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="Serilog.Enrichers.Thread">
+      <HintPath>../app/Serilog.Enrichers.Thread.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="System.ServiceModel">
+      <HintPath>../app/System.ServiceModel.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="Microsoft.Extensions.FileSystemGlobbing">
+      <HintPath>../app/Microsoft.Extensions.FileSystemGlobbing.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="Avalonia.DesignerSupport">
+      <HintPath>../app/Avalonia.DesignerSupport.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="Avalonia.Markup">
+      <HintPath>../app/Avalonia.Markup.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="Microsoft.Extensions.Configuration">
+      <HintPath>../app/Microsoft.Extensions.Configuration.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="NGENUITY">
+      <HintPath>../app/NGENUITY.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="Microsoft.Extensions.Configuration.FileExtensions">
+      <HintPath>../app/Microsoft.Extensions.Configuration.FileExtensions.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="System.Management">
+      <HintPath>../app/System.Management.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="Microsoft.Extensions.ObjectPool">
+      <HintPath>../app/Microsoft.Extensions.ObjectPool.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="Avalonia.HarfBuzz">
+      <HintPath>../app/Avalonia.HarfBuzz.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="Splat.Core">
+      <HintPath>../app/Splat.Core.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="Avalonia.Vulkan">
+      <HintPath>../app/Avalonia.Vulkan.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="Microsoft.IO.RecyclableMemoryStream">
+      <HintPath>../app/Microsoft.IO.RecyclableMemoryStream.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="Avalonia.Controls">
+      <HintPath>../app/Avalonia.Controls.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="SkiaSharp">
+      <HintPath>../app/SkiaSharp.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="System.CodeDom">
+      <HintPath>../app/System.CodeDom.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="Newtonsoft.Json">
+      <HintPath>../app/Newtonsoft.Json.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="Avalonia.Win32.Automation">
+      <HintPath>../app/Avalonia.Win32.Automation.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="System.Reactive">
+      <HintPath>../app/System.Reactive.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="ShimSkiaSharp">
+      <HintPath>../app/ShimSkiaSharp.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Remove="backups/**/*.cs" />
+    <Compile Remove="build/**/*.cs" />
+  </ItemGroup>
+</Project>
